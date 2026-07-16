@@ -1,0 +1,20 @@
+{
+  "name": "fix-coffee",
+  "interface": {
+    "displayName": "Fix Coffee"
+  },
+  "plugins": [
+    {
+      "name": "fixdesk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fixdesk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

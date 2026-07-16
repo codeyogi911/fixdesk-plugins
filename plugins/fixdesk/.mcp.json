@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fixdesk": {
+      "type": "http",
+      "url": "https://mcp.fixcoffee.shop"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "fixdesk",
+  "version": "0.1.0",
+  "description": "Agent-first help desk, CRM, live chat, and knowledge operations for Fix Coffee.",
+  "author": {
+    "name": "Fix Coffee",
+    "email": "support@fixcoffee.in",
+    "url": "https://fixcoffee.shop"
+  },
+  "homepage": "https://support.fixcoffee.shop",
+  "repository": "https://github.com/codeyogi911/fixdesk-plugins",
+  "keywords": [
+    "helpdesk",
+    "crm",
+    "customer-support",
+    "live-chat",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Fixdesk by Fix Coffee",
+    "shortDescription": "Agent-first support and CRM operations.",
+    "longDescription": "Triage tickets, respond to customers, operate live chat, manage contacts and deals, and maintain support knowledge through Fixdesk's governed MCP surface.",
+    "developerName": "Fix Coffee",
+    "category": "Productivity",
+    "capabilities": [
+      "Customer support",
+      "CRM",
+      "Live chat",
+      "Knowledge base"
+    ],
+    "websiteURL": "https://support.fixcoffee.shop",
+    "privacyPolicyURL": "https://fixcoffee.shop/policies/privacy-policy",
+    "termsOfServiceURL": "https://fixcoffee.shop/policies/terms-of-service",
+    "defaultPrompt": [
+      "Open Fixdesk and show me today's support queue.",
+      "Triage urgent tickets and draft the next replies.",
+      "Review open sales enquiries and pipeline follow-ups."
+    ],
+    "brandColor": "#7B2E3F",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

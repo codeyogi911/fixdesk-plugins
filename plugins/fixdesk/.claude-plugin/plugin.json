@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "fixdesk",
+  "displayName": "Fixdesk by Fix Coffee",
+  "version": "0.1.0",
+  "description": "Agent-first help desk, CRM, live chat, and knowledge operations for Fix Coffee.",
+  "author": {
+    "name": "Fix Coffee"
+  },
+  "homepage": "https://support.fixcoffee.shop",
+  "repository": "https://github.com/codeyogi911/fixdesk-plugins",
+  "keywords": [
+    "helpdesk",
+    "crm",
+    "customer-support",
+    "live-chat",
+    "mcp"
+  ],
+  "mcpServers": {
+    "fixdesk": {
+      "type": "http",
+      "url": "https://mcp.fixcoffee.shop"
+    }
+  }
+}

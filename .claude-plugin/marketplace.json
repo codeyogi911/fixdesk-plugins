@@ -1,0 +1,14 @@
+{
+  "name": "fix-coffee",
+  "description": "Agent-first operations from Fix Coffee.",
+  "owner": {
+    "name": "Fix Coffee"
+  },
+  "plugins": [
+    {
+      "name": "fixdesk",
+      "source": "./plugins/fixdesk",
+      "description": "Operate tickets, contacts, chats, deals, and support knowledge through Fixdesk."
+    }
+  ]
+}
